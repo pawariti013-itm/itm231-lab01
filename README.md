@@ -188,7 +188,7 @@ $price       = 45;
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](img/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](img/shop.php013.png)
 
 - [ x ] View page source แล้วไม่พบโค้ด PHP
 - [ / ] commit และ push shop.php ขึ้น Repository แล้ว
