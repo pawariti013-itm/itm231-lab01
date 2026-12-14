@@ -180,19 +180,19 @@
 
 ส่วนของโค้ดที่เพิ่ม:
 
-``````php
+```php
 $featured    = 'ชาเขียวเย็น';
 $price       = 45;
-<p>สินค้าแนะนำ: <?= $featured ?> ราคา <?= $price ?> บาท</p>
+</p> สินค้าแนะนำ: <?= $featured ?> ราคา <?= $price ?> บาท</p>
 
-```  |||
+``` 
 
 ### 5.3 ผลลัพธ์
 
 ![หน้า shop.php ที่แสดงผลถูกต้อง](img/shop.php013.png)
 
-- [ x ] View page source แล้วไม่พบโค้ด PHP
-- [ / ] commit และ push shop.php ขึ้น Repository แล้ว
+- [x] View page source แล้วไม่พบโค้ด PHP
+- [/] commit และ push shop.php ขึ้น Repository แล้ว
 
 ---
 
