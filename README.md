@@ -142,7 +142,7 @@
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
 - **ลิงก์ Repository:** <https://github.com/pawariti013-itm/itm231_lab1>
-- **จำนวน commit:**  3
+- **จำนวน commit:**  4
 
 ผลจาก `git log --oneline`:
 
