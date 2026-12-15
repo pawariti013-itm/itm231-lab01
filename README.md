@@ -146,11 +146,11 @@
 
 ผลจาก `git log --oneline`:
 
-C:\Users\User\Desktop\itm231_lab1>git log --oneline
-3326965 (HEAD -> main, origin/main, origin/HEAD) 3.2 พร้้อมทำหัวข้อที่4
-846496e 3.1
-c73c450 แก้ไขข้อ1-2 พร้อมทำข้อ3
-9fdf23a เทสแก้ไขตาราง(คอมส่วนตัว)
+PS C:\xampp\htdocs\itm231_lab1> git log --oneline
+149ab13 (HEAD -> main) การใช้เอไอ
+18178da ข้อที่5.2-3
+d2dc8f1 5.1.2
+d6d83c7 ข้อ5.1 ทำมาตั้งนานพึ่งรู้ต้องสร้าวไฟล์phpร้านน้ำ ไรวะคนไทย
 
 ตรวจตนเองก่อนส่ง:
 ✓✓✓
